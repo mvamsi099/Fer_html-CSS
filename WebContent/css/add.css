@@ -1,0 +1,121 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: whitesmoke;
+    color:black;
+    line-height: 1.6;
+}
+
+header{
+    background-color: rgb(4, 7, 46);
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
+
+.logo{
+    font-weight: bold;
+    margin-left: 5%;
+
+}
+
+.logo h3{
+    color: aliceblue;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap:30px;
+    margin-right:12% ;
+}
+
+header nav ul li{
+    position: relative;
+
+}
+
+header nav a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 500;
+    transition: transform 0.3s,ease-in;
+
+}
+
+header nav a:hover{
+    color: yellow;
+    text-decoration: underline;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:500px;
+    gap: 25px;
+}
+
+.table-box{
+    border: 2px solid black;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,2);
+    height: fit-content;
+    width:fit-content;
+    padding: 20px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.title{
+    font-weight: bold;
+}
+
+.input-details input{
+    
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    margin-left: 33px;
+    margin-top: 15px;
+    border: 2px solid black;
+    padding: 8px;
+    border-radius: 10px;
+    background: linear-gradient(rgb(35, 35, 4));
+    transition: transform 0.3s,ease-in;
+}
+
+.btn a{
+    text-decoration: none;
+    color:aliceblue;
+}
+
+.btn:hover{
+    background-color: navy;
+    transform: translateY(-5px);
+}
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    background: rgb(4, 7, 46);
+    color: aliceblue;
+    height: fit-content;
+
+}
+
