@@ -1,0 +1,41 @@
+.table{
+
+    border: 2px solid black;
+    height: fit-content;
+    width: fit-content;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.main1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:450px;
+    gap: 25px;
+}
+
+.input-details input{
+   
+    border-radius: 8px;
+    padding: 2px;
+}
+
+.btn1{
+    margin-top: 12px;
+    margin-left: 36px;
+    transition: transform 0.3s,ease-in;
+}
+
+.btn1 a{
+    text-decoration: none;
+    padding: 8px;
+    color: antiquewhite;
+    background-color: navy;
+    border-radius: 8px;
+    
+}
+
+.btn1:hover{
+    transform: translateY(-5px);
+}
